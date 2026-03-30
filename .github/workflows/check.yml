@@ -126,7 +126,7 @@ jobs:
           CGO_ENABLED=0 go build -trimpath -ldflags "${LDFLAGS}" -o agentcord.exe ./cmd/agentcord
       - name: Upload coverage
         if: matrix.os == 'ubuntu-latest'
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v6
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: coverage.out
